@@ -7,12 +7,12 @@
     "test": "node --test"
   },
   "dependencies": {
-    "axios": "^1.7.0",
+    "axios": "^1.22.0",
     "cheerio": "^1.0.0-rc.12",
     "express": "^5.3.0",
     "ioredis": "^6.0.0",
     "node-cron": "^4.6.0",
-    "nodemailer": "^10.1.2",
+    "nodemailer": "^10.6.10",
     "rotating-file-stream": "^3.2.7"
   }
 }

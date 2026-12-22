@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.10.2 - 2026-12-22
+
+### Seguridad
+- Actualizadas las dependencias Axios y Nodemailer, junto con dependencias transitivas compatibles, para corregir vulnerabilidades. Permanecen avisos transitivos de Cheerio pendientes de una solución compatible.
+
 ## v2.10.1 - 2026-11-22
 
 ### Documentación
